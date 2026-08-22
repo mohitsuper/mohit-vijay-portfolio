@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style>
 
 :root{
@@ -797,14 +797,16 @@ nav{
         padding:20px 0;
     }
     .about-right p{margin-top:30px;}
-    .contact{padding:50px 20px 40px;}
+    .contact{padding:50px 20px 40px;min-height:80vh;}
 nav{
         height:75px ;
     }
     .ticker span{
         font-size:32px;
     }
-
+    .contact-title,.contact-email{
+        margin-top:20px;line-height: .8;
+    }
     .intro-title{
         font-size:55px;
     }
@@ -1184,8 +1186,8 @@ nav{
 
             <div class="project-info wow fadeInUp" data-wow-duration=".8s" data-wow-delay=".15s">
 
-                <div class="project-name">
-                    Lakshdeep Fashion
+                <div class="project-name underline text-blue-700">
+                    <a target="_blank" href="https://drive.google.com/drive/folders/1KS6FScd_elG8cL5Z9JYt6IZTCjT3pFYt">Brand Content</a>
                 </div>
 
                 <div class="project-type">
@@ -1249,7 +1251,7 @@ nav{
             <div class="project-info wow fadeInUp" data-wow-duration=".8s" data-wow-delay=".15s">
 
                 <div class="project-name">
-                    Bhagat Mishthan
+                    Web Development
                 </div>
 
                 <div class="project-type">
@@ -1383,7 +1385,7 @@ nav{
     </div>
 
 
-    <div class="about-grid" style="margin-top:80px;">
+    <div class="about-grid" style="margin-top:20px;">
 
 
         <div class="about-photo wow fadeInLeft" data-wow-duration="1.1s">

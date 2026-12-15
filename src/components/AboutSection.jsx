@@ -1,7 +1,10 @@
+import mohitImage from "../../assets/image/mohit-vindavan.jpg";
+
+
 export default function AboutSection() {
   return <section className="about wrap" id="about">
     <figure>
-      <img src="assets/image/mohit-vindavan.jpg" className="object-left" alt="Mohit Vijay" loading="lazy" />
+      <img src={mohitImage} className="object-left" alt="Mohit Vijay" loading="lazy" />
       <figcaption>MOHIT VIJAY · JAIPUR</figcaption>
     </figure>
     <div>

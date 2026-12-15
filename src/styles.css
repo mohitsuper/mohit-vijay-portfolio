@@ -83,7 +83,6 @@ footer a:hover{color:var(--green)}
 }
 @media(prefers-reduced-motion:reduce){.ticker-track,.hero-subphotos img{animation:none;translate:none}}
 
-
 /* Wedding chapter list — cursor-following cinematic preview */
 .category-showcase{position:relative;isolation:isolate;background:var(--green);padding:clamp(82px,10vw,150px) 0 34px;overflow:clip}
 .category-heading .section-top{border-color:#1115}
@@ -167,3 +166,24 @@ footer a:hover{color:var(--green)}
 
   .moments-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   @media(min-width:1024px){.moments-video-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Hero Google Drive highlight */
+.hero-bottom{align-items:center}
+.drive-highlight{position:relative;display:flex;align-items:center;gap:11px;min-width:210px;padding:8px 16px 8px 8px;border:1px solid #111;border-radius:999px;background:#111;color:#fff;overflow:hidden;box-shadow:6px 6px 0 var(--green);animation:drive-float 3.6s ease-in-out infinite;transition:transform .35s ease,box-shadow .35s ease,background .35s ease}
+.drive-highlight::after{content:"";position:absolute;top:-60%;bottom:-60%;left:-45%;width:35%;transform:rotate(18deg);background:linear-gradient(90deg,transparent,#ffffff55,transparent);animation:drive-shine 3.2s ease-in-out infinite}
+.drive-highlight:hover{transform:translate(-3px,-4px);background:#1a1a1a;box-shadow:9px 9px 0 var(--green)}
+.drive-logo-wrap{position:relative;z-index:1;width:46px;height:46px;display:grid;place-items:center;flex:none;border-radius:50%;background:#fff;box-shadow:0 0 0 0 #c8ff3580;animation:drive-pulse 2.2s ease-out infinite}
+.drive-logo-wrap::before{content:"";position:absolute;inset:-5px;border:1px solid var(--green);border-radius:50%;border-right-color:transparent;animation:drive-spin 4s linear infinite}
+.drive-logo{width:27px;height:24px}
+.drive-copy{position:relative;z-index:1;display:flex;flex-direction:column;gap:3px;line-height:1}
+.drive-copy small{font-size:7px;color:#c8ff35;letter-spacing:.08em}
+.drive-copy strong{font-size:9px;letter-spacing:.02em;white-space:nowrap}
+.drive-copy strong span{display:inline-block;margin-left:4px;color:var(--green);transition:transform .25s ease}
+.drive-highlight:hover .drive-copy strong span{transform:translate(3px,-3px)}
+@keyframes drive-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes drive-pulse{0%{box-shadow:0 0 0 0 #c8ff3566}70%{box-shadow:0 0 0 9px #c8ff3500}100%{box-shadow:0 0 0 0 #c8ff3500}}
+@keyframes drive-spin{to{transform:rotate(360deg)}}
+@keyframes drive-shine{0%,18%{left:-45%}55%,100%{left:125%}}
+@media(max-width:900px){.hero-bottom{flex-wrap:wrap}.drive-highlight{min-width:190px;margin-left:auto}.hero-bottom>small{width:100%;text-align:right}}
+@media(max-width:600px){.drive-highlight{order:2;min-width:176px;padding:6px 12px 6px 6px;box-shadow:4px 4px 0 var(--green)}.drive-logo-wrap{width:38px;height:38px}.drive-logo{width:23px;height:20px}.drive-copy strong{font-size:8px}.drive-copy small{font-size:6px}.hero-bottom p{max-width:150px}.hero-bottom .circle{order:3}}
+@media(prefers-reduced-motion:reduce){.drive-highlight,.drive-logo-wrap,.drive-logo-wrap::before,.drive-highlight::after{animation:none!important}}

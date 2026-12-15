@@ -1,7 +1,7 @@
 import { ArrowDownRight } from "lucide-react";
-import mainPortrait from "../../assets/image/im2.png";
-import firstSubImage from "../../assets/image/20261124_221759.jpg";
-import secondSubImage from "../../assets/image/20261126_222201.jpg";
+import mainPortrait from "../../assets/image/20261120_145112.jpg";
+import firstSubImage from "../../assets/image/20261126_222201.jpg";
+import secondSubImage from "../../assets/image/mohit-vindavan.jpg";
 
 export default function HeroSection() {
   return <section className="hero wrap">
@@ -9,11 +9,14 @@ export default function HeroSection() {
     <div className="hero-stage">
       <h1>I CAPTURE<br /><span>WHAT OTHERS</span><br />MISS<span className="orange">.</span></h1>
       <div className="hero-photos  ">
-        <figure className="hero-main-photo bg-red-500 relative">
+        <figure className="hero-main-photo  relative">
           <img src={mainPortrait} className="object-cover" alt="Mohit Vijay, wedding BTS creator" fetchPriority="high" />
           <figcaption>THE GUY BEHIND THE CAMERA ↗</figcaption>
         </figure>
-
+        <div className="hero-subphotos" aria-label="More moments from Mohit's work">
+          <img src={firstSubImage} alt="Wedding celebration captured by Mohit" loading="lazy" />
+          <img src={secondSubImage} className="object-cover object-left" alt="Behind-the-scenes moment from Mohit's work" loading="lazy" />
+        </div>
       </div>
       <aside>REAL PEOPLE.<br />REAL MOMENTS.<br /><b>NO SCRIPT.</b></aside>
     </div>

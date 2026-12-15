@@ -112,8 +112,8 @@ export default function StoriesSection() {
 
     <div className={`category-floating-preview ${activeReel && isDesktopHover() ? "is-visible" : ""}`} ref={previewRef} aria-hidden="true">
       {activeReel && <>
-        <div className="preview-media">
-          <video ref={videoRef} key={activeReel.video} src={activeReel.video} poster={activeReel.poster} muted loop playsInline preload="metadata" />
+        <div className="preview-media ">
+          <video ref={videoRef} key={activeReel.video} src={activeReel.video} poster={activeReel.poster} muted loop playsInline preload="metadata" class="object-fit-contain" />
           <span className="preview-index">0{activeIndex + 1} / 06</span>
           <span className="preview-play">PLAYING MOMENTS</span>
         </div>
@@ -123,7 +123,7 @@ export default function StoriesSection() {
         </div>
       </>}
     </div>
-    <div className="category-footer wrap"><span>06 WAYS TO TELL A STORY</span><span>HOVER TO PREVIEW ↗ · TAP TO OPEN</span></div>
+    <div className="category-footer wrap"><span>HOVER TO PREVIEW ↗ · TAP TO OPEN</span></div>
   </section>;
 }
 

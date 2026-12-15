@@ -82,7 +82,7 @@ export default function StoriesSection() {
               }
             }}
             onMouseMove={movePreview}
-            onFocus={() => setActiveIndex(index)}
+            onFocus={() => { if (isDesktopHover()) setActiveIndex(index); }}
             onBlur={closeDesktopPreview}
             onClick={() => openCategory(index)}
             aria-expanded={selected}

@@ -1,7 +1,7 @@
 export default function AboutSection() {
   return <section className="about wrap" id="about">
     <figure>
-      <img src="/image.jpg" alt="Mohit Vijay" loading="lazy" />
+      <img src="assets/image/image.jpg" alt="Mohit Vijay" loading="lazy" />
       <figcaption>MOHIT VIJAY · JAIPUR</figcaption>
     </figure>
     <div>

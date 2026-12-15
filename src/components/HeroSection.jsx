@@ -8,15 +8,12 @@ export default function HeroSection() {
     <p className="eyebrow">● WEDDING BTS · CREATIVE REELS · JAIPUR, INDIA</p>
     <div className="hero-stage">
       <h1>I CAPTURE<br /><span>WHAT OTHERS</span><br />MISS<span className="orange">.</span></h1>
-      <div className="hero-photos">
-        <figure className="hero-main-photo">
-          <img src={mainPortrait} alt="Mohit Vijay, wedding BTS creator" fetchPriority="high" />
+      <div className="hero-photos  ">
+        <figure className="hero-main-photo bg-red-500 relative">
+          <img src={mainPortrait} className="object-cover" alt="Mohit Vijay, wedding BTS creator" fetchPriority="high" />
           <figcaption>THE GUY BEHIND THE CAMERA ↗</figcaption>
         </figure>
-        <div className="hero-subphotos" aria-label="More photos of Mohit Vijay">
-          <img src={firstSubImage} alt="Mohit Vijay portrait" height="100px" width="100px" />
-          <img src={secondSubImage} alt="Mohit Vijay at an event" height="100px" width="100px" />
-        </div>
+
       </div>
       <aside>REAL PEOPLE.<br />REAL MOMENTS.<br /><b>NO SCRIPT.</b></aside>
     </div>
